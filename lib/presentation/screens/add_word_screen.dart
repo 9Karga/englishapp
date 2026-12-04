@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../data/datasources/seed_vocabulary.dart';
 import '../../domain/models/word_model.dart';
 
 class AddWordScreen extends StatefulWidget {
@@ -16,6 +17,8 @@ class _AddWordScreenState extends State<AddWordScreen> {
   final _englishController = TextEditingController();
   final _turkishController = TextEditingController();
   final _sentenceController = TextEditingController();
+  // Varsayılan seçili kategori:
+  String _selectedCategory = SeedVocabulary.categories.first;
 
   // Sayfa kapatıldığında kontrolcüleri RAM'den temizle:
   @override
@@ -60,7 +63,33 @@ class _AddWordScreenState extends State<AddWordScreen> {
           key: _formKey,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch, // Elemanları yatayda tam genişliğe yay
-            children: [
+            children: [DropdownButtonFormField<String>(
+              initialValue: _selectedCategory,
+              dropdownColor: const Color(0xFF1E1E1E),
+              style: const TextStyle(color: Colors.white, fontSize: 16),
+              decoration: InputDecoration(
+                labelText: 'Kategori',
+                labelStyle: const TextStyle(color: Colors.white70),
+                filled: true,
+                fillColor: const Color(0xFF1E1E1E),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                  borderSide: BorderSide.none,
+                ),
+              ),
+              items: SeedVocabulary.categories.map((category) {
+                return DropdownMenuItem(
+                  value: category,
+                  child: Text(category),
+                );
+              }).toList(),
+              onChanged: (value) {
+                if (value != null) {
+                  setState(() => _selectedCategory = value);
+                }
+              },
+            ),
+              const SizedBox(height: 16),
               _buildTextField(
                 controller: _englishController,
                 label: 'İngilizce Kelime',
@@ -80,7 +109,7 @@ class _AddWordScreenState extends State<AddWordScreen> {
                 label: 'Örnek Cümle',
                 hint: 'Örn: Smartphones have become ubiquitous.',
                 validatorMessage: 'Lütfen örnek bir cümle yazın',
-                maxLines: 3, // Örnek cümle kutusu 3 satır yüksekliğinde olsun
+                maxLines: 3,
               ),
               const SizedBox(height: 32),
               SizedBox(
@@ -105,6 +134,7 @@ class _AddWordScreenState extends State<AddWordScreen> {
         ),
       ),
     );
+
   }
 
   // Tekrar eden TextFormField tasarımını tek metotta topladık:

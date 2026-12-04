@@ -6,6 +6,7 @@ class WordModel {
   final String exampleSentence;  // Örnek cümle (Metin)
   final int repetitionCount;     // Kaç kez doğru bilindiği (Tam sayı)
   final DateTime nextReviewDate; // Bir sonraki tekrar tarihi (Tarih)
+  final String category;
 
   // 2. Kurucu Metot (Constructor - Şablonu doldurma kuralı)
   const WordModel({
@@ -13,6 +14,7 @@ class WordModel {
     required this.english,
     required this.turkish,
     required this.exampleSentence,
+    this.category = 'Genel',
     this.repetitionCount = 0, // Başlangıçta belirtilmezse otomatik 0 olsun
     required this.nextReviewDate,
   });
@@ -55,6 +57,18 @@ class WordModel {
       exampleSentence: map['exampleSentence'] as String,
       repetitionCount: map['repetitionCount'] as int,
       nextReviewDate: DateTime.parse(map['nextReviewDate'] as String),
+    );
+  }
+  // YENİ: JSON dosyasından okunan ham veriyi ilk kez WordModel'e çevirir
+  factory WordModel.fromJson(Map<String, dynamic> json) {
+    return WordModel(
+      id: json['id'] as String,
+      english: json['english'] as String,
+      turkish: json['turkish'] as String,
+      exampleSentence: json['exampleSentence'] as String,
+      category: json['category'] as String? ?? 'Genel',
+      repetitionCount: 0,
+      nextReviewDate: DateTime.now(),
     );
   }
 }
