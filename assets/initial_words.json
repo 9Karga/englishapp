@@ -1,0 +1,254 @@
+[
+  {
+    "id": "verb_1",
+    "english": "Provide",
+    "turkish": "Sağlamak, temin etmek",
+    "exampleSentence": "Trees provide shade and fresh air in summer.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_2",
+    "english": "Require",
+    "turkish": "Gerektirmek, ihtiyaç duymak",
+    "exampleSentence": "Learning a new language requires daily practice.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_3",
+    "english": "Improve",
+    "turkish": "Geliştirmek, iyileştirmek",
+    "exampleSentence": "Reading books will improve your vocabulary quickly.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_4",
+    "english": "Decide",
+    "turkish": "Karar vermek",
+    "exampleSentence": "I cannot decide which book to read first.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_5",
+    "english": "Explain",
+    "turkish": "Açıklamak",
+    "exampleSentence": "Could you explain this rule one more time?",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_6",
+    "english": "Consider",
+    "turkish": "Düşünmek, göz önünde bulundurmak",
+    "exampleSentence": "We should consider all options before making a choice.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_7",
+    "english": "Suggest",
+    "turkish": "Önermek, tavsiye etmek",
+    "exampleSentence": "I suggest taking a short break after studying.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_8",
+    "english": "Achieve",
+    "turkish": "Başarmak, elde etmek",
+    "exampleSentence": "She worked hard to achieve her goals.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_9",
+    "english": "Avoid",
+    "turkish": "Kaçınmak, uzak durmak",
+    "exampleSentence": "Try to avoid making the same mistake twice.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_10",
+    "english": "Realize",
+    "turkish": "Fark etmek, anlamak",
+    "exampleSentence": "I did not realize how late it was.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_11",
+    "english": "Compare",
+    "turkish": "Karşılaştırmak",
+    "exampleSentence": "Always compare prices before buying a new phone.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "verb_12",
+    "english": "Allow",
+    "turkish": "İzin vermek, olanak tanımak",
+    "exampleSentence": "This app allows you to practice offline.",
+    "category": "En Sık Fiiller"
+  },
+  {
+    "id": "conj_1",
+    "english": "However",
+    "turkish": "Ancak, buna rağmen",
+    "exampleSentence": "The exam was difficult; however, I passed it.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "conj_2",
+    "english": "Although",
+    "turkish": "-e rağmen, gerçi",
+    "exampleSentence": "Although it was raining, we went for a walk.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "conj_3",
+    "english": "Therefore",
+    "turkish": "Bu nedenle, dolayısıyla",
+    "exampleSentence": "He missed the bus; therefore, he arrived late.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "conj_4",
+    "english": "Unless",
+    "turkish": "-medikçe, -madıkça",
+    "exampleSentence": "You will not improve unless you practice regularly.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "conj_5",
+    "english": "Meanwhile",
+    "turkish": "Bu arada, o esnada",
+    "exampleSentence": "Cook the pasta; meanwhile, prepare the sauce.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "conj_6",
+    "english": "Instead of",
+    "turkish": "... yerine",
+    "exampleSentence": "Drink water instead of sugary sodas.",
+    "category": "Bağlaçlar"
+  },
+  {
+    "id": "adj_1",
+    "english": "Reliable",
+    "turkish": "Güvenilir, sağlam",
+    "exampleSentence": "She is a reliable friend who always keeps her promises.",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "adj_2",
+    "english": "Crowded",
+    "turkish": "Kalabalık",
+    "exampleSentence": "The subway is always crowded during rush hour.",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "adj_3",
+    "english": "Essential",
+    "turkish": "Temel, vazgeçilmez",
+    "exampleSentence": "Water is essential for all living things.",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "adj_4",
+    "english": "Accurate",
+    "turkish": "Doğru, hatasız, tam",
+    "exampleSentence": "Please make sure your calculations are accurate.",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "adj_5",
+    "english": "Available",
+    "turkish": "Müsait, mevcut",
+    "exampleSentence": "Is this seat available or is someone sitting here?",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "adj_6",
+    "english": "Fluent",
+    "turkish": "Akıcı (dil konuşma)",
+    "exampleSentence": "She speaks fluent English and Spanish.",
+    "category": "Sıfatlar"
+  },
+  {
+    "id": "fruit_1",
+    "english": "Pomegranate",
+    "turkish": "Nar",
+    "exampleSentence": "Pomegranate juice is rich in vitamins.",
+    "category": "Meyveler"
+  },
+  {
+    "id": "fruit_2",
+    "english": "Strawberry",
+    "turkish": "Çilek",
+    "exampleSentence": "Would you like some fresh strawberry jam?",
+    "category": "Meyveler"
+  },
+  {
+    "id": "fruit_3",
+    "english": "Peach",
+    "turkish": "Şeftali",
+    "exampleSentence": "This peach is very sweet and juicy.",
+    "category": "Meyveler"
+  },
+  {
+    "id": "fruit_4",
+    "english": "Fig",
+    "turkish": "İncir",
+    "exampleSentence": "Dried fig is a popular healthy snack.",
+    "category": "Meyveler"
+  },
+  {
+    "id": "time_1",
+    "english": "Quarter past",
+    "turkish": "... çeyrek geçe",
+    "exampleSentence": "The train leaves at a quarter past eight.",
+    "category": "Zaman & Saat"
+  },
+  {
+    "id": "time_2",
+    "english": "Half past",
+    "turkish": "... buçuk",
+    "exampleSentence": "We usually have dinner at half past seven.",
+    "category": "Zaman & Saat"
+  },
+  {
+    "id": "time_3",
+    "english": "Midnight",
+    "turkish": "Gece yarısı",
+    "exampleSentence": "The bus arrives in Istanbul around midnight.",
+    "category": "Zaman & Saat"
+  },
+  {
+    "id": "time_4",
+    "english": "Fortnight",
+    "turkish": "İki hafta (14 gün)",
+    "exampleSentence": "We are going on vacation in a fortnight.",
+    "category": "Zaman & Saat"
+  },
+  {
+    "id": "num_1",
+    "english": "Dozen",
+    "turkish": "Düzine (12 adet)",
+    "exampleSentence": "I bought a dozen eggs from the market.",
+    "category": "Sayılar"
+  },
+  {
+    "id": "num_2",
+    "english": "Thousand",
+    "turkish": "Bin (1.000)",
+    "exampleSentence": "More than two thousand people attended the concert.",
+    "category": "Sayılar"
+  },
+  {
+    "id": "num_3",
+    "english": "Twice",
+    "turkish": "İki kez, iki katı",
+    "exampleSentence": "I brush my teeth at least twice a day.",
+    "category": "Sayılar"
+  },
+  {
+    "id": "num_4",
+    "english": "Quarter",
+    "turkish": "Çeyrek (Dörtte bir)",
+    "exampleSentence": "A quarter of the students passed the exam easily.",
+    "category": "Sayılar"
+  }
+]
